@@ -1,5 +1,3 @@
-# Welcome to the Firetable Wiki!
-
 ### [Get started with Firetable using this guide →](wiki/Getting-Started)
 
 Read our wiki pages using the navigation on the right.
