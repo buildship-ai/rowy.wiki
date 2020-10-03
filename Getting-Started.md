@@ -1,8 +1,20 @@
-# Before you begin
-
 To set up Firetable, you must be comfortable with working with the command line.
 
-You must have at least a basic understanding of how to use NPM and install NPM packages globally.
+You must have at least a basic understanding of how to use npm and install npm packages globally.
+
+
+
+<table><tbody><tr><td>
+
+### Contents
+
+- [Installation requirements](#installation-requirements)
+- [Create and set up a Firebase project](#create-and-set-up-a-firebase-project)
+- [Set up Firetable with the Firetable CLI](#set-up-firetable-with-the-firetable-cli)
+- [Enable your account](#enable-your-account)
+- [Manually set up Firetable app](#manually-set-up-firetable-app)
+
+</td></tr></tbody></table>
 
 
 
@@ -20,12 +32,15 @@ You must have at least a basic understanding of how to use NPM and install NPM p
 Before you can use Firetable, you must have a Firebase project set up with Firestore and Firebase Authentication enabled.
 
 1. Create a new project using the [Firebase Console.](https://console.firebase.google.com/)
-2. Create a Firestore database. [(Firebase instructions)](https://firebase.google.com/docs/firestore/quickstart#create)
+
+2. Create a Firestore database using the [Firebase Console.](https://console.firebase.google.com/project/_/firestore)  
+    [Firebase instructions ↗](https://firebase.google.com/docs/firestore/quickstart#create)
+
 3. Set up Firestore Security Rules. You have three options:
 
     1. Use Test Mode in the database creation workflow.
-    2. If you didn’t select Test Mode, but would like to allow unlimited access to the entire database for testing purposes, use the following rules. Copy and paste the following code in the **Rules** tab in the Cloud Firestore section of the Firebase Console.
-        ```
+    2. If you didn’t select Test Mode, but would like to allow unlimited access to the entire database for testing purposes, use the following rules. Copy and paste the following code in the [Rules tab](https://console.firebase.google.com/project/_/firestore/rules) in the Cloud Firestore section of the Firebase Console.
+        ```js
         rules_version = '2';
         service cloud.firestore {
           match /databases/{database}/documents {
@@ -35,11 +50,12 @@ Before you can use Firetable, you must have a Firebase project set up with Fires
           }
         }
         ```
-    3. Set up your own custom rules with role-based access [using our guide here.](RULES.md)
+    3. Set up your own custom rules with role-based access [using our guide here.](wiki/Firetable-Role-Based-Security-Rules)
 
 3. Upgrade project to the Blaze Plan. This is required if you upload any Firetable Cloud Functions. You can stay on the Free (Spark) Plan until you upload a Cloud Function.
 
-4. Enable the Google sign-in method in **Authentication / Sign-in method**. [(Firebase instructions)](https://firebase.google.com/docs/auth/web/google-signin)
+4. Enable the Google sign-in method in [Authentication > Sign-in method.](https://console.firebase.google.com/project/firetable-test-d2fa7/authentication/providers)  
+    [Firebase instructions ↗](https://firebase.google.com/docs/auth/web/google-signin)
 
 
 
@@ -47,24 +63,31 @@ Before you can use Firetable, you must have a Firebase project set up with Fires
 
 ✅ **RECOMMENDED.** The Firetable CLI automates the steps required to set up the Firetable app on your computer.
 
-Install the Firetable CLI globally.
+If you don’t want to install and run the Firetable CLI, you can [manually set it up.](#manually-set-up-firetable-app)
 
-```
-yarn global add firetable
-```
+1. Install the Firetable CLI globally.
+    ```
+    yarn global add firetable
+    ```
 
-Then run the following command, specifying the directory for your Firetable app.
+2. Then run the following command, specifying the directory for your Firetable app.
+    ```
+    firetable init [directory]
+    ```
 
-```
-firetable init [directory]
-```
+3. Now you can run Firetable locally using:
+    ```
+    cd [directory]
+    firetable start
+    ```
 
-Now you can run Firetable locally using:
 
-```
-cd [directory]
-firetable start
-```
+
+# Enable your account
+
+When you first sign in to Firetable, you may see an error in the bottom-left, “You must set roles for this user.” Firetable relies on role-based access controls. You can quickly set your account to have the `ADMIN` role with the Firetable CLI to fix this.
+
+[Read about how to set user roles with the Firetable CLI →](wiki/Firetable-Role-Based-Security-Rules#set-user-roles-with-the-firetable-cli)
 
 
 
@@ -96,7 +119,7 @@ If you don’t want to run the Firetable CLI, follow these steps:
     yarn
     ```
 
-4. Run app locally.
+4. Run the app locally.
     ```
     yarn start
     ```
