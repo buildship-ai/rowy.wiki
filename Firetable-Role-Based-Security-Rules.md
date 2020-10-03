@@ -1,4 +1,6 @@
-Firetable has role-based access controls using Firestore Security Rules and [custom claims in Firebase Authentication.](https://firebase.google.com/docs/auth/admin/custom-claims)
+Firetable has role-based access controls using Firestore Security Rules and custom claims in Firebase Authentication.
+
+[Read more about custom claims ↗](https://firebase.google.com/docs/auth/admin/custom-claims)
 
 
 
@@ -19,13 +21,13 @@ Firetable has role-based access controls using Firestore Security Rules and [cus
 
 # Set user roles with the Firetable CLI
 
-1. Download your project’s service account private key file from the [Firebase Console in Project Settings > Service Accounts.](https://console.firebase.google.com/u/0/project/_/settings/serviceaccounts/adminsdk) This is used to run Firebase Admin SDK commands on your computer.
+1. Download your project’s service account private key file from the Firebase Console in [Project Settings > Service Accounts.](https://console.firebase.google.com/u/0/project/_/settings/serviceaccounts/adminsdk) This is used to run Firebase Admin SDK commands on your computer.
 
 2. Save the JSON file, without renaming it, in your current working directory.  
     The file name should look like `PROJECT-ID-firebase-adminsdk-ALPHANUMERIC-CHARACTERS.json`
 
 3. Run the following command to set the roles of the Firebase Authentication user.  
-    You can view all users in Firebase Authentication and find there emails in the [Firebase Console.](https://console.firebase.google.com/project/firetable-test-d2fa7/authentication/users)
+    You can view all users in Firebase Authentication and find there emails in the [Firebase Console.](https://console.firebase.google.com/project/_/authentication/users)
     ```
     firetable auth:setRoles <email> <roles>
     ```
@@ -50,7 +52,7 @@ Firetable has role-based access controls using Firestore Security Rules and [cus
 
 Alternatively, you can run this Node.js script to set roles on a Firebase Authentication user. You can run it in your command line or as part of a Cloud Function.
 
-⚠️ Make sure you have your project’s service account private key JSON file from the [Firebase Console in Project Settings > Service Accounts.](https://console.firebase.google.com/u/0/project/_/settings/serviceaccounts/adminsdk)
+⚠️ Make sure you have your project’s service account private key JSON file from the Firebase Console in [Project Settings > Service Accounts.](https://console.firebase.google.com/u/0/project/_/settings/serviceaccounts/adminsdk)
 
 ```js
 import * as admin from "firebase-admin";
@@ -84,7 +86,7 @@ setClaims("EMAIL", {
 
 # Write Firestore Security Rules with user roles
 
-Before continuing, make sure to read [Firebase’s guide on writing Firebase Security Rules here.](https://firebase.google.com/docs/firestore/security/rules-structure)
+Before continuing, make sure to read [Firebase’s guide on writing Firebase Security Rules ↗](https://firebase.google.com/docs/firestore/security/rules-structure)
 
 To apply your rules, paste them in the [Firebase Console here](https://console.firebase.google.com/u/0/project/_/firestore/rules) and make sure to **Publish** them.
 
@@ -92,7 +94,8 @@ To apply your rules, paste them in the [Firebase Console here](https://console.f
 
 ## Helper functions
 
-Here are some helper functions you can use to make it easier to write rules. [Read more about custom rules functions here.](https://firebase.google.com/docs/firestore/security/rules-conditions?authuser=0#custom_functions)
+Here are some helper functions you can use to make it easier to write rules.  
+[Read more about custom rules functions ↗](https://firebase.google.com/docs/firestore/security/rules-conditions#custom_functions)
 
 ```js
 rules_version = '2'
