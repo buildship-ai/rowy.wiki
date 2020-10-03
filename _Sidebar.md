@@ -11,7 +11,7 @@
 
 <div />
 
-- [Firetable CLI Manual](https://github.com/AntlerVC/firetable/wiki/Firetable-CLI-Manual)
+- [Firetable CLI Manual](https://github.com/AntlerVC/firetable/tree/master/cli#readme)
 
 <div />
 
