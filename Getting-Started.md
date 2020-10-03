@@ -25,6 +25,11 @@ You must have at least a basic understanding of how to use npm and install npm p
 - [Yarn](https://classic.yarnpkg.com/en/docs/install/)
 - [Firebase CLI](https://firebase.google.com/docs/cli)
 
+Also, make sure you are logged in to your Firebase account in the Firebase CLI:
+```
+firebase login
+```
+
 
 
 # Create and set up a Firebase project
