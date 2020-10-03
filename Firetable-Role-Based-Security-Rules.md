@@ -86,7 +86,7 @@ setClaims("EMAIL", {
 
 # Write Firestore Security Rules with user roles
 
-Before continuing, make sure to read [Firebase’s guide on writing Firebase Security Rules ↗](https://firebase.google.com/docs/firestore/security/rules-structure)
+Before continuing, make sure to read [Firebase’s guide on writing Firestore Security Rules ↗](https://firebase.google.com/docs/firestore/security/rules-structure)
 
 To apply your rules, paste them in the [Firebase Console here](https://console.firebase.google.com/u/0/project/_/firestore/rules) and make sure to **Publish** them.
 
