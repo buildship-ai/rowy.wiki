@@ -55,7 +55,7 @@ Before you can use Firetable, you must have a Firebase project set up with Fires
           }
         }
         ```
-    3. Set up your own custom rules with role-based access [using our guide here.](https://github.com/AntlerVC/firetable/wiki/Firetable-Role-Based-Security-Rules)
+    3. Set up your own custom rules with role-based access [using our guide here.](https://github.com/AntlerVC/firetable/wiki/Role-Based-Security-Rules)
 
 3. Upgrade project to the Blaze Plan. This is required if you upload any Firetable Cloud Functions. You can stay on the Free (Spark) Plan until you upload a Cloud Function.
 
@@ -96,7 +96,7 @@ When you first sign in to Firetable, you may see an error in the bottom-left, �
 
 Firetable relies on role-based access controls. You can quickly set your account to have the `ADMIN` role with the Firetable CLI to fix this.
 
-### [Read about how to set user roles with the Firetable CLI →](https://github.com/AntlerVC/firetable/wiki/Firetable-Role-Based-Security-Rules#set-user-roles-with-the-firetable-cli)
+### [Read about how to set user roles with the Firetable CLI →](https://github.com/AntlerVC/firetable/wiki/Role-Based-Security-Rules#set-user-roles-with-the-firetable-cli)
 
 
 
