@@ -27,7 +27,7 @@ Firetable has role-based access controls using Firestore Security Rules and cust
     The file name should look like `PROJECT-ID-firebase-adminsdk-ALPHANUMERIC-CHARACTERS.json`
 
 3. Run the following command to set the roles of the Firebase Authentication user.  
-    You can view all users in Firebase Authentication and find there emails in the [Firebase Console.](https://console.firebase.google.com/project/_/authentication/users)
+    You can view all users in Firebase Authentication and find their emails in the [Firebase Console.](https://console.firebase.google.com/project/_/authentication/users)
     ```
     firetable auth:setRoles <email> <roles>
     ```
