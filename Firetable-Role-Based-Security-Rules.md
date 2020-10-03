@@ -52,7 +52,7 @@ Firetable has role-based access controls using Firestore Security Rules and cust
 
 Alternatively, you can run this Node.js script to set roles on a Firebase Authentication user. You can run it in your command line or as part of a Cloud Function.
 
-⚠️ Make sure you have your project’s service account private key JSON file from the Firebase Console in [Project Settings > Service Accounts.](https://console.firebase.google.com/u/0/project/_/settings/serviceaccounts/adminsdk)
+**⚠️** Make sure you have your project’s service account private key JSON file from the Firebase Console in [Project Settings > Service Accounts.](https://console.firebase.google.com/u/0/project/_/settings/serviceaccounts/adminsdk)
 
 ```js
 import * as admin from "firebase-admin";
