@@ -54,7 +54,7 @@ Before you can use Firetable, you must have a Firebase project set up with Fires
 
 3. Upgrade project to the Blaze Plan. This is required if you upload any Firetable Cloud Functions. You can stay on the Free (Spark) Plan until you upload a Cloud Function.
 
-4. Enable the Google sign-in method in [Authentication > Sign-in method.](https://console.firebase.google.com/project/firetable-test-d2fa7/authentication/providers)  
+4. Enable the Google sign-in method in [Authentication > Sign-in method.](https://console.firebase.google.com/project/_/authentication/providers)  
     [Firebase instructions ↗](https://firebase.google.com/docs/auth/web/google-signin)
 
 
