@@ -7,7 +7,7 @@
 <div />
 
 - [Getting Started](https://github.com/AntlerVC/firetable/wiki/Getting-Started)
-- [Firetable Role Based Security Rules](https://github.com/AntlerVC/firetable/wiki/Firetable-Role-Based-Security-Rules)
+- [Role Based Security Rules](https://github.com/AntlerVC/firetable/wiki/Role-Based-Security-Rules)
 
 <div />
 
