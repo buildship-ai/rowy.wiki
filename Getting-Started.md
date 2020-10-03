@@ -90,9 +90,13 @@ If you don’t want to install and run the Firetable CLI, you can [manually set 
 
 # Enable your account
 
-When you first sign in to Firetable, you may see an error in the bottom-left, “You must set roles for this user.” Firetable relies on role-based access controls. You can quickly set your account to have the `ADMIN` role with the Firetable CLI to fix this.
+When you first sign in to Firetable, you may see an error in the bottom-left, “You must set roles for this user.”
 
-[Read about how to set user roles with the Firetable CLI →](wiki/Firetable-Role-Based-Security-Rules#set-user-roles-with-the-firetable-cli)
+![Screenshot of error](https://i.imgur.com/Yigo2CK.png)
+
+Firetable relies on role-based access controls. You can quickly set your account to have the `ADMIN` role with the Firetable CLI to fix this.
+
+### [Read about how to set user roles with the Firetable CLI →](wiki/Firetable-Role-Based-Security-Rules#set-user-roles-with-the-firetable-cli)
 
 
 
