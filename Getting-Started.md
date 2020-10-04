@@ -38,8 +38,12 @@ Before you can use Firetable, you must have a Firebase project set up with Fires
 
 1. Create a new project using the [Firebase Console.](https://console.firebase.google.com/)
 
+    [[images/create-firebase-project.png]]
+
 2. Create a Firestore database using the [Firebase Console.](https://console.firebase.google.com/project/_/firestore)  
     [Firebase instructions ↗](https://firebase.google.com/docs/firestore/quickstart#create)
+
+    [[images/create-database.png]]
 
 3. Set up Firestore Security Rules. You have three options:
 
@@ -61,6 +65,8 @@ Before you can use Firetable, you must have a Firebase project set up with Fires
 
 4. Enable the Google sign-in method in [Authentication > Sign-in method.](https://console.firebase.google.com/project/_/authentication/providers)  
     [Firebase instructions ↗](https://firebase.google.com/docs/auth/web/google-signin)
+
+    [[images/enable-google-sign-in.png]]
 
 
 
@@ -92,7 +98,7 @@ If you don’t want to install and run the Firetable CLI, you can [manually set 
 
 When you first sign in to Firetable, you may see an error in the bottom-left, “You must set roles for this user.”
 
-![Screenshot of error](https://i.imgur.com/Yigo2CK.png)
+<img src="https://raw.githubusercontent.com/wiki/AntlerVC/firetable/images/must-set-roles.png" alt="Screenshot of error" width="467" height="90" />
 
 Firetable relies on role-based access controls. You can quickly set your account to have the `ADMIN` role with the Firetable CLI to fix this.
 
