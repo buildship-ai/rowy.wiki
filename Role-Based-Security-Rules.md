@@ -2,10 +2,6 @@ Firetable has role-based access controls using Firestore Security Rules and cust
 
 [Read more about custom claims ↗](https://firebase.google.com/docs/auth/admin/custom-claims)
 
-<img align="right" src="/AntlerVC/firetable/wiki/images/firebase/authentication.png" alt="Firebase Authentication" width="328" height="286" />
-<img align="right" src="/AntlerVC/firetable/wiki/images/firebase/firestore.png" alt="Firestore" width="328" height="286" />
-<br />
-
 
 
 <table><tbody><tr><td>
