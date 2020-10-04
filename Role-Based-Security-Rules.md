@@ -37,12 +37,12 @@ Firetable has role-based access controls using Firestore Security Rules and cust
 
 - Give your account the `ADMIN` role for testing purposes.
     ```
-    firetable auth:setRoles your-account@gmail.com ADMIN
+    firetable auth:setRoles your_account@gmail.com ADMIN
     ```
 
 - Give another user multiple roles, separated by commas.
     ```
-    firetable auth:setRoles someone-else@gmail.com VIEWER,OPS
+    firetable auth:setRoles someone_else@gmail.com VIEWER,OPS
     ```
 
 
@@ -53,11 +53,13 @@ Alternatively, you can run this Node.js script to set roles on a Firebase Authen
 
 **⚠️** Make sure you have your project’s service account private key JSON file from the Firebase Console in [Project Settings > Service Accounts.](https://console.firebase.google.com/u/0/project/_/settings/serviceaccounts/adminsdk)
 
+You should also have your Firebase Project ID handy. You can find it in the [Firebase Console.](https://console.firebase.google.com/project/_/settings/general)
+
 ```js
 import * as admin from "firebase-admin";
 
-// 👉 Set your project ID
-const projectId = "YOUR FIREBASE PROJECT ID HERE";
+// 👉 Set your project ID. Find it in https://console.firebase.google.com/project/_/settings/general
+const projectId = "YOUR_FIREBASE_PROJECT_ID_HERE";
 console.log(`Running on ${projectId}`);
 
 // 👉 Import your service account key file. Make sure to change this path if necessary.
