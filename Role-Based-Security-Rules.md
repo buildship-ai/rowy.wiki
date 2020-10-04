@@ -1,5 +1,4 @@
 Firetable has role-based access controls using Firestore Security Rules and custom claims in Firebase Authentication.
-
 [Read more about custom claims ↗](https://firebase.google.com/docs/auth/admin/custom-claims)
 
 
