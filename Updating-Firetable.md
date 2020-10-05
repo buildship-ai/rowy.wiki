@@ -13,7 +13,7 @@ The procedure to update Firetable depends on how you downloaded Firetable.
 - [You used the Firetable CLI or cloned this repo](#you-used-the-firetable-cli-or-cloned-this-repo)
   * [You committed changes](#you-committed-changes)
 - [You forked Firetable](#you-forked-firetable)
-- [Redeploy Firetable](#redeploy-firetable)
+- [Rebuild and redeploy Firetable](#rebuild-and-redeploy-firetable)
 
 </td></tr></tbody></table>
 
@@ -80,13 +80,14 @@ If you forked Firetable using GitHub and cloned your fork repository, your `orig
 
 
 
-# Redeploy Firetable
+# Rebuild and redeploy Firetable
 
-Once you have received the latest updates to Firetable on your local repository, you should redeploy Firetable to your web host.
+Once you have received the latest updates to Firetable on your local repository, you should rebuild and redeploy Firetable to your web host.
 
-If you’re using Firebase Hosting (or used the Firetable CLI to deploy before), you can use the Firetable CLI to deploy:
+If you’re using Firebase Hosting (or used the Firetable CLI to deploy before), you can use the Firetable CLI to rebuild and redeploy:
 
 ```
+firetable build
 firetable deploy
 ```
 
