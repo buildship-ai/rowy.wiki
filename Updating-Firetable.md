@@ -91,4 +91,4 @@ firetable build
 firetable deploy
 ```
 
-[Firetable CLI Manual →](https://github.com/AntlerVC/firetable/tree/master/cli#readme)
+[Firetable CLI Manual →](https://github.com/AntlerVC/firetable-cli#readme)
