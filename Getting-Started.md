@@ -72,7 +72,7 @@ Before you can use Firetable, you must have a Firebase project set up with Fires
 
 # Set up Firetable with the Firetable CLI
 
-✅ **RECOMMENDED.** The [Firetable CLI](https://github.com/AntlerVC/firetable/tree/master/cli#readme) automates the steps required to set up the Firetable app on your computer.
+✅ **RECOMMENDED.** The [Firetable CLI](https://github.com/AntlerVC/firetable-cli#readme) automates the steps required to set up the Firetable app on your computer.
 
 If you don’t want to install and run the Firetable CLI, you can [manually set it up.](#manually-set-up-firetable-app)
 
