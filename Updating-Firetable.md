@@ -1,6 +1,6 @@
-We frequently push updates to Firetable through this Git repository’s main branch.
+We release updates to Firetable through this Git repository’s main branch. You can [view releases here](https://github.com/AntlerVC/firetable/releases).
 
-To update Firetable, you must be comfortable with working with the command line and a basic understanding of Git.
+To update Firetable, you must be comfortable with working with the command line and have a basic understanding of Git.
 
 The procedure to update Firetable depends on how you downloaded Firetable.
 
