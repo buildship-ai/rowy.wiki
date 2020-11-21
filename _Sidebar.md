@@ -17,7 +17,7 @@
 ### Reference
 
 - [Firetable CLI Manual](https://github.com/AntlerVC/firetable-cli#readme)
-- [Column Types](https://github.com/AntlerVC/firetable/wiki/Column-Types)
+- [Field Types](https://github.com/AntlerVC/firetable/wiki/Field-Types)
 - [Firestore Data Model](https://firebase.google.com/docs/firestore/data-model)
 
 
