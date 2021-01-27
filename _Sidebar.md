@@ -16,9 +16,15 @@
 
 ### Reference
 
-- [Firetable CLI Manual](https://github.com/AntlerVC/firetable-cli#readme)
 - [Field Types](https://github.com/AntlerVC/firetable/wiki/Field-Types)
+- [Firetable CLI Manual](https://github.com/AntlerVC/firetable-cli#readme)
 - [Firestore Data Model](https://firebase.google.com/docs/firestore/data-model)
+
+
+
+### Implementation Details
+
+- [SideDrawer](https://github.com/AntlerVC/firetable/wiki/Implementation-Details:-SideDrawer)
 
 
 
