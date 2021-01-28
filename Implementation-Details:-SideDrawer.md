@@ -2,17 +2,39 @@ The `SideDrawer` component is an alternative way for the user to update document
 
 **Source Code:** [`www/src/components/SideDrawer`](../tree/master/www/src/components/SideDrawer)
 
+
+
+<table><tbody><tr><td>
+
+### Contents
+
+- [3rd-party dependency: React Hook Form](#3rd-party-dependency--react-hook-form)
+- [How it works](#how-it-works)
+  * [`Form` component](#-form--component)
+  * [`Autosave` component](#-autosave--component)
+  * [`Reset` component](#-reset--component)
+
+</td></tr></tbody></table>
+
+
+
 # 3rd-party dependency: React Hook Form
 
 Inside `SideDrawer`, we have the [`Form`](../blob/master/www/src/components/SideDrawer/Form/index.tsx) component, which uses [React Hook Form](https://react-hook-form.com/) to provide the hooks required to track the current row’s values, the user’s inputted values, and which fields the user has “dirtied” (interacted with and edited). React Hook Form allows us to build a form-like UI _without_ relying on controlled components, so whenever a user types in a textbox, the entire form does not re-render.
+
+
 
 # How it works
 
 For each field type, we provide a `SideDrawerField` component alongside the `TableCell` component. They use React Hook Form’s [Controller](https://react-hook-form.com/api/#Controller) to access the current row values and let the form component know when the user has input a value.
 
+
+
 ## `Form` component
 
 The `Form` component is rendered with a key, which is set to the currently selected row’s document path. Alongside `Reset`, this ensures the form always has the correct data for the currently selected row, and does not accidentally overwrite the newly-selected row with the previously-selected row’s data.
+
+
 
 ## `Autosave` component
 
@@ -25,6 +47,8 @@ A `useEffect` dependent on that debounced state then updates the values of cells
 The effect then calls [`updateCell`](../blob/master/www/src/contexts/FiretableContext.tsx), which is the same function used by the `Table` component, on each field that needs to be updated. Usually, the effect only calls it once for one field at a time since the user does not update multiple fields fast enough.
 
 Once the update is successful, the effect resets all dirty fields to prevent them being updated again in the future, in case the user updates a different field in the same row.
+
+
 
 ## `Reset` component
 
