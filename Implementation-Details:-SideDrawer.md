@@ -8,11 +8,11 @@ The `SideDrawer` component is an alternative way for the user to update document
 
 ### Contents
 
-- [3rd-party dependency: React Hook Form](#3rd-party-dependency--react-hook-form)
+- [3rd-party dependency: React Hook Form](#3rd-party-dependency-react-hook-form)
 - [How it works](#how-it-works)
-  * [`Form` component](#-form--component)
-  * [`Autosave` component](#-autosave--component)
-  * [`Reset` component](#-reset--component)
+  * [`Form` component](#form-component)
+  * [`Autosave` component](#autosave-component)
+  * [`Reset` component](#reset-component)
 
 </td></tr></tbody></table>
 
