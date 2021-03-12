@@ -11,7 +11,7 @@
 - [Getting Started](https://github.com/AntlerVC/firetable/wiki/Getting-Started)
 - [Role Based Security Rules](https://github.com/AntlerVC/firetable/wiki/Role-Based-Security-Rules)
 - [Updating Firetable](https://github.com/AntlerVC/firetable/wiki/Updating-Firetable)
-- [FT Functions](https://github.com/AntlerVC/firetable/wiki/)
+- [FT Functions](https://github.com/AntlerVC/firetable/wiki/FT-Functions)
 
 
 ### Reference
