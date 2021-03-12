@@ -87,8 +87,9 @@ Once you have received the latest updates to Firetable on your local repository,
 If you’re using Firebase Hosting (or used the Firetable CLI to deploy before), you can use the Firetable CLI to rebuild and redeploy:
 
 ```
-firetable build
-firetable deploy
+cd www
+yarn build
+yarn deploy
 ```
 
 [Firetable CLI Manual →](https://github.com/AntlerVC/firetable-cli#readme)
