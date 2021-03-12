@@ -15,6 +15,31 @@ Sparks that integrate 3rd party services use [Google Secret Manager](https://clo
 
 Keeps an Algolia index synced up with a Firestore collection.
 
+
+### Example:
+
+```
+{
+    type: 'algoliaIndex',
+    triggers: ['create', 'update', 'delete'],
+    shouldRun: true,
+    requiredFields: ["firstName",'lastName',"email"],
+    sparkBody: {
+      fieldsToSync: [
+        "firstName",
+        "lastName",
+        "email",
+        "preferredName",
+        "profilePhoto",
+        "personalBio",
+      ],
+      index: 'students',
+      row:({row})=>row,
+      objectID: ({ ref }) => ref.id,
+        }
+    },
+```
+
 ### Secret Manager setup:
 
 Secret Name: ```algolia```
