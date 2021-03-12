@@ -1,5 +1,3 @@
-## Setting up cloud Run FT Builder
-
 ### Prerequisites
 
 You'll need a firebase CI Token to allow the [Cloud Run](https://cloud.google.com/run) project to automatically deploy new ft functions.
