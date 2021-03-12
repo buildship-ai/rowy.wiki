@@ -11,7 +11,7 @@
 - [Getting Started](https://github.com/AntlerVC/firetable/wiki/Getting-Started)
 - [Role Based Security Rules](https://github.com/AntlerVC/firetable/wiki/Role-Based-Security-Rules)
 - [Updating Firetable](https://github.com/AntlerVC/firetable/wiki/Updating-Firetable)
-- [FT Functions](https://github.com/AntlerVC/firetable/wiki/FT-Functions)
+<!--- - [FT Functions](https://github.com/AntlerVC/firetable/wiki/FT-Functions) --->
 
 
 ### Reference
@@ -19,7 +19,7 @@
 - [Field Types](https://github.com/AntlerVC/firetable/wiki/Field-Types)
 - [Firetable CLI Manual](https://github.com/AntlerVC/firetable-cli#readme)
 - [Firestore Data Model](https://firebase.google.com/docs/firestore/data-model)
-- [Sparks](https://github.com/AntlerVC/firetable/wiki/Sparks)
+<!--- - [Sparks](https://github.com/AntlerVC/firetable/wiki/Sparks) --->
 
 
 
