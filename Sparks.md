@@ -7,8 +7,14 @@ Sparks are declarative functions that simplify integrations with Firestore.
 
 Sparks that integrate 3rd party services use [Google Secret Manager](https://cloud.google.com/secret-manager) to store and access the secrets of the services. Ensure That Secret manager is enabled and the spark required secret added before using the spark in Firetable.
 
-# Available Sparks
+## Sparks anatomy
 
+
+* type
+* triggers
+* shouldRun
+* requiredFields
+* sparkBody
 
 
 ## algoliaIndex (Source Code)
@@ -33,7 +39,7 @@ Keeps an Algolia index synced up with a Firestore collection.
         "profilePhoto",
         "personalBio",
       ],
-      index: 'students',
+      index: 'users',
       row:({row})=>row,
       objectID: ({ ref }) => ref.id,
         }
