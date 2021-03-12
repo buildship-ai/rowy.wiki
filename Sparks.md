@@ -51,7 +51,7 @@ Secret Value:
 
 ## slackMessage (Source Code)
 
-sends slack messages
+Sends slack messages, 
 
 ### Secret Manager setup:
 
