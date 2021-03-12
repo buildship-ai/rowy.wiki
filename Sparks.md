@@ -1,1 +1,51 @@
-#TODO
+# Intro
+
+
+Sparks are declarative functions that simplify integrations with Firestore.
+
+**Sparks require [FT-Build](https://github.com/AntlerVC/firetable/wiki/FT-Functions#setting-up-cloud-run-ft-builder) to be setup**
+
+Sparks that integrate 3rd party services use [Google Secret Manager](https://cloud.google.com/secret-manager) to store and access the secrets of the services. Ensure That Secret manager is enabled and the spark required secret added before using the spark in Firetable.
+
+# Available Sparks
+
+
+
+## algoliaIndex (Source Code)
+
+Keeps an Algolia index synced up with a Firestore collection.
+
+### Secret Manager setup:
+
+Secret Name: ```algolia```
+
+Secret Value: 
+```
+{"appId":"YOUR_ALGOLIA_APP_ID","adminKey":"YOUR_ALGOLIA_ADMIN_KEY","searchKey":"YOUR_ALGOLIA_SEARCH_KEY"}
+```
+
+## slackMessage (Source Code)
+
+sends slack messages
+
+### Secret Manager setup:
+
+Secret Name: ```slack```
+
+Secret Value: 
+```
+{"token": "SLACK_APP_TOKEN", "signingKey": "YOUR_SLACK_APP_SIGNING_KEY"}
+```
+
+## sendGridEmail (Source Code)
+
+Integrates with Sendgrid to simplify sending emails
+
+### Secret Manager setup:
+
+Secret Name: ```sendgrid```
+
+Secret Value: 
+```
+SENDGRID_API_KEY
+```
