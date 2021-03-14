@@ -19,6 +19,7 @@
 - [Field Types](https://github.com/AntlerVC/firetable/wiki/Field-Types)
 - [Firetable CLI Manual](https://github.com/AntlerVC/firetable-cli#readme)
 - [Firestore Data Model](https://firebase.google.com/docs/firestore/data-model)
+- [Firetable Actions](https://github.com/shamsmosowi/FiretableActions)
 <!--- - [Sparks](https://github.com/AntlerVC/firetable/wiki/Sparks) --->
 
 
