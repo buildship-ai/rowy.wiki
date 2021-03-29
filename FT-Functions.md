@@ -7,22 +7,13 @@ Firetable cloud functions are an onWrite Trigger cloud functions that can be set
 * Derivatives
 * Row initialisation (Dynamic default values)
 
+
 ## Setting up cloud Run FT Builder
-
-### Prerequisites
-
-You'll need a firebase CI Token to allow the [Cloud Run](https://cloud.google.com/run) project to automatically deploy new ft functions.
-
-Ensure that you have [firebase-tools](https://www.npmjs.com/package/firebase-tools) and [gcloud](https://cloud.google.com/sdk/docs/install) installed locally.
-
-Prepare a Firebase Token by running the following command in your terminal ```firebase login:ci``` complete the authentication prompt. Then return to the terminal for the firebase token.
-
-### Deployment
 
 Run the deploy setup shell script from the `ft_build` folder and pass in project ID, firebase token as parameters. Example: 
 ```
 cd ft_build
-./deploy.sh --firebase-token [YOUR FIREBASE TOKEN] --project-id [YOUR GCLOUD PROJECT ID]
+./deploy.sh --project-id [YOUR GCLOUD PROJECT ID]
 ```
 Note: remove brackets when replacing parameters. Wait for it to finish deploy.
 
