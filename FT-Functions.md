@@ -10,14 +10,14 @@ Firetable cloud functions are an onWrite Trigger cloud functions that can be set
 
 ## Setting up cloud Run FT Builder
 
-Run the deploy setup shell script from the `ft_build` folder and pass in project ID, firebase token as parameters. Example: 
+Run the deploy setup shell script from the `ft_build` folder and pass in project ID as a parameter.
 ```
 cd ft_build
 ./deploy.sh --project-id [YOUR GCLOUD PROJECT ID]
 ```
 Note: remove brackets when replacing parameters. Wait for it to finish deploy.
 
-Go through the gcloud cli prompts, enabling Cloud Run API and selecting the region
+Go through the gcloud cli prompts to set your cloud run, enabling Cloud Run API and selecting the region
 
 Once the deployment is complete you should see URL for the cloud run instance 
 Example 
