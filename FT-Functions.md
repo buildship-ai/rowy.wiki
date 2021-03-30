@@ -5,7 +5,7 @@ Firetable cloud functions are an onWrite Trigger cloud functions that can be set
 ### Firetable features that require FT Functions
 * [Sparks](https://github.com/AntlerVC/firetable/wiki/Sparks)
 * Derivatives
-* Row initialisation (Dynamic default values)
+* Row initialisation (Required for dynamic default values)
 
 
 ## Setting up cloud Run FT Builder
