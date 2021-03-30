@@ -1,10 +1,3 @@
-### Prerequisites
-
-You'll need a firebase CI Token to allow the [Cloud Run](https://cloud.google.com/run) project to automatically deploy new ft functions.
-
-Ensure that you have [firebase-tools](https://www.npmjs.com/package/firebase-tools) and [gcloud](https://cloud.google.com/sdk/docs/install) installed locally.
-
-Prepare a Firebase Token by running the following command in your terminal ```firebase login:ci``` complete the authentication prompt. Then return to the terminal for the firebase token.
 
 ### Deployment
 
