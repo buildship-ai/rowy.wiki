@@ -13,6 +13,7 @@ Firetable cloud functions are an onWrite Trigger cloud functions that can be set
 Ensure that you have gcloud installed then run the deploy setup shell script from the `ft_build` folder and pass in project ID as a parameter.
 ```
 cd ft_build
+yarn install
 ./deploy.sh --project-id [YOUR GCLOUD PROJECT ID]
 ```
 Note: remove brackets when replacing parameters. Wait for it to finish deploy.
