@@ -17,7 +17,7 @@ Sparks that integrate 3rd party services use [Google Secret Manager](https://clo
 * sparkBody
 
 
-## algoliaIndex (Source Code)
+## algoliaIndex [(Source Code)](https://github.com/AntlerVC/firetable/blob/rc/ft_build/sparksLib/algoliaIndex.ts)
 
 Keeps an Algolia index synced up with a Firestore collection.
 
@@ -55,7 +55,7 @@ Secret Value:
 {"appId":"YOUR_ALGOLIA_APP_ID","adminKey":"YOUR_ALGOLIA_ADMIN_KEY","searchKey":"YOUR_ALGOLIA_SEARCH_KEY"}
 ```
 
-## slackMessage (Source Code)
+## slackMessage [(Source Code)](https://github.com/AntlerVC/firetable/blob/rc/ft_build/sparksLib/slackMessage.ts)
 
 Sends slack messages, 
 
@@ -68,7 +68,7 @@ Secret Value:
 {"token": "SLACK_APP_TOKEN", "signingKey": "YOUR_SLACK_APP_SIGNING_KEY"}
 ```
 
-## sendGridEmail (Source Code)
+## sendGridEmail [(Source Code)](https://github.com/AntlerVC/firetable/blob/rc/ft_build/sparksLib/sendgridEmail.ts)
 
 Integrates with Sendgrid to simplify sending emails
 
@@ -79,4 +79,17 @@ Secret Name: ```sendgrid```
 Secret Value: 
 ```
 SENDGRID_API_KEY
+```
+
+## twilioMessage [(Source Code)](https://github.com/AntlerVC/firetable/blob/rc/ft_build/sparksLib/twilioMessage.ts)
+
+Integrates with twilio to simplify sending SMS/Whatsapp messages
+
+### Secret Manager setup:
+
+Secret Name: ```twilio```
+
+Secret Value: 
+```
+{ "accountSid":"TWILIO_SID", "authToken":"TOKEN" }
 ```
