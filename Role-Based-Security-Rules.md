@@ -35,7 +35,7 @@ To use Firetable, you must:
     firetable auth:setRoles <email> <roles>
     ```
 
-
+⚠️ Before setting any user roles, ensure that the email has a corresponding account on [Firebase Auth](https://console.firebase.google.com/project/_/authentication/users). 
 
 ## Example roles
 
