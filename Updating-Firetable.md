@@ -26,6 +26,24 @@ If you used the Firetable CLI or cloned this repo and did not change the Git rem
 ```
 git pull origin master
 ```
+Update frontend dependencies 
+```
+cd www
+yarn
+```
+check to that your .env file (environment variables) are configured correctly [details](https://github.com/FiretableProject/firetable/wiki/Getting-Started#manually-set-up-firetable-app).
+
+To run the app locally 
+
+```
+yarn start
+```
+
+
+
+
+
+
 
 ## You committed changes
 
