@@ -29,4 +29,4 @@ You can also go to [Cloud Run console](https://console.cloud.google.com/run) and
 
 Make sure you are Logged in Firetable with an ADMIN role, click the settings button on the bottom right of the home page and this will let you configure the trigger URL. Just paste it in.
 
-[[images/firetable-function-settings.png]]
+[[images/firetable-functions-setting.png]]
