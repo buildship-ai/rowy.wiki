@@ -1,4 +1,4 @@
-We release updates to Firetable through this Git repository’s main branch. You can [view releases here](https://github.com/AntlerVC/firetable/releases).
+We release updates to Firetable through this Git repository’s main branch. You can [view releases here](https://github.com/FiretableProject/firetable/releases).
 
 To update Firetable, you must be comfortable with working with the command line and have a basic understanding of Git.
 
@@ -51,7 +51,7 @@ If you committed any changes to the code, excluding adding config files, you can
 
 You may see the following in your terminal:
 ```sh
-Merge branch 'master' of https://github.com/AntlerVC/firetable
+Merge branch 'master' of https://github.com/FiretableProject/firetable
 # Please enter a commit message to explain why this merge is necessary,
 # especially if it merges an updated upstream into a topic branch.
 ```
@@ -71,7 +71,7 @@ If you forked Firetable using GitHub and cloned your fork repository, your `orig
 
 1. Set this repository as the `upstream` repository.
     ```
-    git remote add upstream https://github.com/AntlerVC/firetable.git
+    git remote add upstream https://github.com/FiretableProject/firetable.git
     ```
 
 2. Fetch the latest commits from this repository.
@@ -110,4 +110,4 @@ yarn build
 yarn deploy
 ```
 
-[Firetable CLI Manual →](https://github.com/AntlerVC/firetable-cli#readme)
+[Firetable CLI Manual →](https://github.com/FiretableProject/firetable-cli#readme)
