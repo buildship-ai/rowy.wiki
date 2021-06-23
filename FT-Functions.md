@@ -1,14 +1,18 @@
 # FT Functions
 
-Firetable cloud functions are an onWrite Trigger cloud functions that can be setup for each Firetable (collection/collectionGroup/subCollection) table, to enable backend functionality of Firetable.
+Firetable cloud functions are an onWrite Trigger cloud functions that can be setup for each Firetable (collection/collectionGroup/subCollection) table, to enable the backend functionality of Firetable.
 
 ### Firetable features that require FT Functions
 
-* [Derivatives](https://github.com/AntlerVC/firetable/wiki/Derivatives)
+* [Derivatives](https://github.com/AntlerVC/firetable/wiki/Derivatives) 
 * [Default Values](https://github.com/AntlerVC/firetable/wiki/Default-Values)
 * [Sparks](https://github.com/AntlerVC/firetable/wiki/Sparks)
 
+
+For Firetable cloud functions to be available they need to be built and deployed by the ft-builder cloud
+
 ## Setting up cloud Run FT Builder
+
 
 Ensure that you have [gcloud cli](https://cloud.google.com/sdk/gcloud) installed then run the deploy setup shell script from the `ft_build` folder and pass in project ID as a parameter.
 ```
