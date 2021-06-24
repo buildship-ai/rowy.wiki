@@ -1,10 +1,25 @@
-# Welcome to the Firetable Wiki!
+<h1 align="center">
+    Welcome to the Firetable Wiki!
+</h1>
 
-### [Get started with Firetable using this guide →](wiki/Getting-Started)
+<h3 align="center">
+<a href="wiki/Getting-Started">Get started with Firetable using this guide →</a>
 
+</h3>
+
+<p align="center">
 Read our wiki pages using the navigation on the right.
+</p>
 
-<br />
-<br />
 
-[![Firetable: Combine the power of Firestore with the simplicity of spreadsheets](https://firetable.io/social-image.jpg)](https://firetable.io)
+<h3 align="center">
+Join us on <a href="https://discord.gg/B8yAD5PDX4">Discord</a><span> and </span><a href="https://twitter.com/firetableio">Twitter</a> 🙌
+</h3>
+
+
+<p align="center">
+  <a href="https://try.firetable.io" >
+    <img align="center" alt="Firetable demo GIF" src="https://firetable.io/demo.gif" width="100%">
+  </a>
+</p>
+<br/>
