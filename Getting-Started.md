@@ -30,7 +30,9 @@ firebase login
 
 [Firetable CLI](https://github.com/AntlerVC/firetable-cli#readme) automates the steps required to set up the Firetable app on your computer.
 
-If you don’t want to install and run the Firetable CLI, you can [set it up manually](#manually-set-up-firetable-app) as described below in the next section.
+_Alternatively, if you don’t want to install using Firetable CLI, you can [set it up manually](#manually-set-up-firetable-app) using the instructions in the next section._
+
+Before you can use Firetable, you must have a Firebase project set up with Firestore and Firebase Authentication enabled. In case you do not have a Firebase project, you can set it up using [instructions here](https://github.com/FiretableProject/firetable/wiki/Create-and-set-up-a-Firebase-project).
 
 1. Install the Firetable CLI globally.
     ```
