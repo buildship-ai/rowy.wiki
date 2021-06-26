@@ -1,20 +1,20 @@
 # Intro
 
 
-Sparks are declarative functions that simplify integrations with Firestore.
+Sparks are cloud functions that simplify integrations with Firestore.
 
 **Sparks require [FT-Build](https://github.com/AntlerVC/firetable/wiki/FT-Functions#setting-up-cloud-run-ft-builder) to be setup**
 
-Sparks that integrate 3rd party services use [Google Secret Manager](https://cloud.google.com/secret-manager) to store and access the secrets of the services. Ensure That Secret manager is enabled and the spark required secret added before using the spark in Firetable.
+Sparks that integrate 3rd party services use [Google Secret Manager](https://cloud.google.com/secret-manager) to store and access the secrets of the services. Ensure that the Secret Manager is enabled and the spark required secret added before using the spark in Firetable.
 
 ## Sparks anatomy
 
 
-* type
-* triggers
-* shouldRun
-* requiredFields
-* sparkBody
+* type - name of the spark
+* triggers - create/update/delete
+* shouldRun - enable the spark
+* requiredFields - required columns fields for this spark 
+* sparkBody - data for your spark to run
 
 
 ## algoliaIndex [(Source Code)](https://github.com/AntlerVC/firetable/blob/rc/ft_build/sparksLib/algoliaIndex.ts)
