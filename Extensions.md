@@ -1,20 +1,18 @@
 # Intro
 
+Extensions are cloud functions that simplify integrations with Firestore.
 
-Sparks are cloud functions that simplify integrations with Firestore.
+**Extensions require [FT-Build](https://github.com/AntlerVC/firetable/wiki/FT-Functions#setting-up-cloud-run-ft-builder) to be setup**
 
-**Sparks require [FT-Build](https://github.com/AntlerVC/firetable/wiki/FT-Functions#setting-up-cloud-run-ft-builder) to be setup**
+Extensions that integrate 3rd party services use [Google Secret Manager](https://cloud.google.com/secret-manager) to store and access the secrets of the services. Ensure that the Secret Manager is enabled and the required secret added before using the extension in Firetable.
 
-Sparks that integrate 3rd party services use [Google Secret Manager](https://cloud.google.com/secret-manager) to store and access the secrets of the services. Ensure that the Secret Manager is enabled and the spark required secret added before using the spark in Firetable.
+## Extensions anatomy
 
-## Sparks anatomy
-
-
-* type - name of the spark
+* type - name of the extension
 * triggers - create/update/delete
-* shouldRun - enable the spark
-* requiredFields - required columns fields for this spark 
-* sparkBody - data for your spark to run
+* shouldRun - enable the extension
+* requiredFields - required columns fields for this extension 
+* sparkBody - data for your extension to run
 
 
 ## algoliaIndex [(Source Code)](https://github.com/AntlerVC/firetable/blob/rc/ft_build/sparksLib/algoliaIndex.ts)
