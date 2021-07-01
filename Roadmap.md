@@ -94,7 +94,7 @@
 
 - [ ] Themes
 - [ ] Table templates
-- [ ] multi auth
+- [x] multi auth
 - [ ] Table view only mode
 - [ ] Make a toggle switch to allow single/multi
   - [ ] Image
@@ -104,3 +104,4 @@
 - [ ] Mark primary/unique columns
 - [ ] Webhooks
 - [ ] Firestore Rules automation
+- [ ] ft-build: configurable memory/timeout/env
