@@ -72,11 +72,12 @@ If you don’t want to [setup using Firetable CLI](#setup-firetable-using-fireta
     - Create a .env file in the `www` directory.
 
     - Get the Firebase **Project ID** and **Web API Key** from your Firebase project’s **Settings** page. Click the cog icon on the left sidebar (under the Firebase logo) and click **Project settings.**
-
-    - (Optional) Get the generated **Application ID** and **Search-Only API Key** from the Algolia **API Keys** page.
         ```
         REACT_APP_FIREBASE_PROJECT_ID = 
         REACT_APP_FIREBASE_PROJECT_WEB_API_KEY = 
+        ```
+    - (Optional) Get the generated **Application ID** and **Search-Only API Key** from the Algolia **API Keys** page.
+        ```
         REACT_APP_ALGOLIA_APP_ID = 
         REACT_APP_ALGOLIA_SEARCH_API_KEY = 
         ```
