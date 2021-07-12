@@ -103,10 +103,6 @@ Here are some helper functions you can use to make it easier to write rules.
 [Read more about custom rules functions ↗](https://firebase.google.com/docs/firestore/security/rules-conditions#custom_functions)
 
 ```js
-rules_version = '2'
-service cloud.firestore {
-  match /databases/{database}/documents {
-
     // User must have one role. `role` is a string.
     function hasRole(role) {
       return role in request.auth.token.roles
@@ -121,9 +117,6 @@ service cloud.firestore {
     function isOwner(docId) {
       return request.auth.uid == resource.id || request.auth.uid == docId
     }
-
-  }
-}
 ```
 
 
@@ -143,7 +136,7 @@ service cloud.firestore {
     match /{document=**} {
       allow read, write: if hasRole("ADMIN")
     }
-
+  
     // Allow users to read this collection to view Firetable tables and columns.
     match /_FIRETABLE_/settings {
       allow read: if hasRole("INTERNAL")
@@ -151,6 +144,11 @@ service cloud.firestore {
       match /{collection=**}/{tableName} {
         allow read: if hasRole("INTERNAL")
       }
+    }
+
+    // Allow unauthenticated read access to firetable public settings doc used for configuring signin auth and themes
+    match /_FIRETABLE_/publicSettings {
+       allow get:if true;
     }
 
     // Allow users to read and write to this collection for
