@@ -14,15 +14,7 @@ For Firetable cloud functions to be available they need to be built and deployed
 ## Setting up cloud Run FT Builder
 
 
-Ensure that you have [gcloud cli](https://cloud.google.com/sdk/gcloud) installed then run the deploy setup shell script from the `ft_build` folder and pass in project ID as a parameter.
-```
-cd ft_build
-yarn install
-./deploy.sh --project-id [YOUR GCLOUD PROJECT ID]
-```
-Note: remove brackets when replacing parameters. Wait for it to finish deploy.
-
-Go through the gcloud cli prompts to set your cloud run, enabling Cloud Run API and selecting the region
+click this [link](https://deploy.cloud.run/?git_repo=https://github.com/FiretableProject/FunctionsBuilder.git) and go through the  prompts to set your cloud run builder intance, enabling Cloud Run API and selecting the region
 
 Once the deployment is complete you should see URL for the cloud run instance 
 Example 
