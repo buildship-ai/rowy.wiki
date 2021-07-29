@@ -20,14 +20,14 @@ Dynamic value feature allows for use of javascript code to be evaluated to gener
 
 the document ref can be used to set the dynamic value
 
-```
+```javascript
 const parentDoc = await ref.parent.parent.get()
 return parentDoc.get("email")
 ```
 
 Row and db are accessible 
 
-```
+```javascript
 const query = await db.collection("someCollection").where("aField","==",row.someKey).get()
 
 return query.docs[0].get("keyName")
@@ -35,7 +35,7 @@ return query.docs[0].get("keyName")
 
 any npm can be used just by requiring it Eg:
 
-```
+```javascript
 const { v4: uuidv4 } = require('uuid');
 return uuidv4();
 ```
