@@ -3,8 +3,67 @@
 # Basic use case
 use row value to simplify queries
 
+Example: Generate boolean value to use in filtering requests based on the condition of multiple field values, without the need for creating a composite index.
+
+```javascript
+// mark document as ready for approval
+if(row.amount&&row.claim description)return true;
+else return false
+```
+
+
 # Intermediate use case
 use db to enrich document
 
+Example: Add sensitive data to document in a secure backend environment rather than allowing client side to set it,
+
+```javascript
+// get user doc
+const userDoc = db.collection('users').doc(row.uid)
+return userDoc.get('email')
+```
+
 # Advanced use case
-use npm
+use npm to install any node js package
+### REST API Request 
+
+To connect with any REST API you can install [got](https://www.npmjs.com/package/got) or other rest api libraries
+
+Example: using GPT3 API to extract airport codes from a text then returning it as an array
+
+```javascript
+const got = require('got');
+const prompt = `Airport code extractor:\n\nText: \"I want to fly form Los Angeles to Miami.\"\nAirport codes: LAX, MIA\n\nText: \"${row.text}\"\nAirport codes:`;
+
+const url = 'https://api.openai.com/v1/engines/davinci/completions';
+const params = {
+    "prompt": prompt,
+    "max_tokens": 60,
+    "temperature": 0.3,
+    "frequency_penalty": 0,
+    "top_p":1,
+    "stop":["\n"]
+};
+const headers = {
+    'Authorization': `Bearer ${'secret-key'}`,
+};
+const response = await got.post(url, { json: params, headers: headers }).json();
+return response.choices[0].text.split(',').map(x=>x.trim())
+```
+
+### Google cloud API
+
+Example: Translating a text into another language
+
+After [enabling the Translation api](https://console.cloud.google.com/flows/enableapi?apiid=translate.googleapis.com) you can translate any text with just few lines of code, with the api credentials automatically set by the cloud function as the [default service account](https://cloud.google.com/iam/docs/service-accounts#default)
+
+
+```javascript
+const {Translate} = require('@google-cloud/translate').v2;
+
+// Instantiates a client 
+const translate = new Translate();
+// Translates text column into Spanish
+const [translation] = await translate.translate(row.text, 'es');
+return translation
+```
