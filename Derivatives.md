@@ -1,4 +1,6 @@
+# Intro
 
+Derivatives are functions that are evaluated when other specified fields in a document
 
 # Basic use case
 use row value to simplify queries
