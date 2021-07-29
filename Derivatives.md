@@ -2,8 +2,8 @@
 
 Derivatives are functions that are evaluated when other specified fields in a document are set or updated.
 
-# Basic use case
-use row value to simplify queries
+## Basic use case
+Use row value to simplify queries
 
 Example: Generate boolean value to use in filtering requests based on the condition of multiple field values, without the need for creating a composite index.
 
@@ -14,8 +14,8 @@ else return false
 ```
 
 
-# Intermediate use case
-use db to enrich document
+## Intermediate use case
+Use db to enrich document
 
 Example: Add sensitive data to document in a secure backend environment rather than allowing client side to set it, Or to simplify the client app logic, you can use derivative to enrich document with data from other documents in the database
 
@@ -25,8 +25,8 @@ const userDoc = db.collection('users').doc(row.uid)
 return userDoc.get('email')
 ```
 
-# Advanced use case
-use npm to install any node js package
+## Advanced use case
+Use npm packages for external functionality.
 ### REST API Request 
 
 To connect with any REST API you can install [got](https://www.npmjs.com/package/got) or other rest api libraries
