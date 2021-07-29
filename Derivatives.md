@@ -15,7 +15,7 @@ else return false
 # Intermediate use case
 use db to enrich document
 
-Example: Add sensitive data to document in a secure backend environment rather than allowing client side to set it,
+Example: Add sensitive data to document in a secure backend environment rather than allowing client side to set it, Or to simplify the client app logic, you can use derivative to enrich document with data from other documents in the database
 
 ```javascript
 // get user doc
