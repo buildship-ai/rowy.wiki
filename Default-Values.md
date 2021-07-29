@@ -25,7 +25,7 @@ const parentDoc = await ref.parent.parent.get()
 return parentDoc.get("email")
 ```
 
-Row and db are accessable 
+Row and db are accessible 
 
 ```
 const query = await db.collection("someCollection").where("aField","==",row.someKey).get()
