@@ -1,6 +1,6 @@
 # Intro
 
-Derivatives are functions that are evaluated when other specified fields in a document
+Derivatives are functions that are evaluated when other specified fields in a document are set or updated.
 
 # Basic use case
 use row value to simplify queries
