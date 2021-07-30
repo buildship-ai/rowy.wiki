@@ -2,14 +2,15 @@
 
 Derivatives are functions that are evaluated when other specified fields in a document are set or updated.
 
+
 ## Basic use case
-Use row value to simplify queries
+Add an additional field to simplify client-side queries
 
 Example: Generate boolean value to use in filtering requests based on the condition of multiple field values, without the need for creating a composite index.
 
 ```javascript
 // mark document as ready for approval
-if(row.amount&&row.claim description)return true;
+if(row.amount && row.claim)return true;
 else return false
 ```
 
