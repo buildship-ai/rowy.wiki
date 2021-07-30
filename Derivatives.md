@@ -1,6 +1,15 @@
 # Intro
 
-Derivatives are functions that are evaluated when other specified fields in a document are set or updated.
+Derivatives are functional columns that are evaluated when other specified columns on the table are set or updated.
+
+Derivative scripts have access to the following variables
+```javascript
+ref:FirebaseFirestore.DocumentReference // reference of the row that is being evaluated 
+storage:firebasestorage.Storage // access to firebase storage/cloud storage of the gcp project
+db:FirebaseFirestore.Firestore // access to the firestore instance allowing to access any collection/doc 
+auth:adminauth.BaseAuth // access to firebase auth
+row // equivalent of doc.data() with types defined be the table structure
+```
 
 
 ## Basic use case
