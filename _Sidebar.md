@@ -1,5 +1,3 @@
-<br>
-
 # Firetable Wiki
 
 - [Home](https://github.com/AntlerVC/firetable/wiki/Home)
