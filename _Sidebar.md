@@ -1,6 +1,4 @@
-<br />
-
-![Firetable](https://raw.githubusercontent.com/AntlerVC/firetable/master/www/src/assets/firetable-with-wordmark.svg)
+# Firetable
 
 - [Home](https://github.com/AntlerVC/firetable/wiki/Home)
 
