@@ -10,7 +10,7 @@
 - [Role Based Security Rules](https://github.com/AntlerVC/firetable/wiki/Role-Based-Security-Rules)
 - [Updating Firetable](https://github.com/AntlerVC/firetable/wiki/Updating-Firetable)
 - [FT Functions](https://github.com/AntlerVC/firetable/wiki/FT-Functions)
-- [Derivatives](https://github.com/AntlerVC/firetable/wiki/Derivatives)
+- [Derivative Fields](https://github.com/AntlerVC/firetable/wiki/Derivative-Fields)
 - [Default Values](https://github.com/AntlerVC/firetable/wiki/Default-Values)
 <!--- - [Sparks](https://github.com/AntlerVC/firetable/wiki/Sparks) --->
 
