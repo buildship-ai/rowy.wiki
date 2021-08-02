@@ -59,9 +59,9 @@ Merge branch 'master' of https://github.com/FiretableProject/firetable
 If the terminal says `nano` above that, press `Ctrl` + `X` to merge the changes.  
 If it does not, you may be using vim. Press `Esc`, then type `:wq`, then hit `Enter` to merge the changes.
 
-If a merge conflict, you must resolve them before continuing. [Read GitHub’s guide on addressing merge conflicts ↗️](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/addressing-merge-conflicts)
+If a merge conflict, you must resolve them before continuing. [Read GitHub’s guide on addressing merge conflicts ↗](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/addressing-merge-conflicts)
 
-If you have any other issues, [read GitHub’s guide to Git ↗️](https://docs.github.com/en/free-pro-team@latest/github/using-git/using-common-git-commands)
+If you have any other issues, [read GitHub’s guide to Git ↗](https://docs.github.com/en/free-pro-team@latest/github/using-git/using-common-git-commands)
 
 
 
@@ -89,7 +89,7 @@ If you forked Firetable using GitHub and cloned your fork repository, your `orig
     git merge upstream/master
     ```
     If you have made any changes to the code, you will likely face a merge conflict. You must resolve them before continuing.  
-    [Read GitHub’s guide on addressing merge conflicts ↗️](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/addressing-merge-conflicts)
+    [Read GitHub’s guide on addressing merge conflicts ↗](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/addressing-merge-conflicts)
 
 5. Push your changes to your fork.
     ```
