@@ -1,4 +1,6 @@
-Derivative fields derive their value from other fields in the row. They are automatically evaluated whenever the dependent fields are updated. Write a function body that returns the value to be displayed in the field. This code is run in a Node.js cloud function.
+Derivative fields derive their value from other fields in the row. They are automatically evaluated whenever the dependent fields are updated.
+
+In Column Settings, write a function body that returns the value to be displayed in the field. This code is run in a Node.js cloud function.
 
 To use Derivative fields, you must:
 - be comfortable writing simple JavaScript code and
