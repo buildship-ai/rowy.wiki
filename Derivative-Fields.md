@@ -24,7 +24,7 @@ To use Derivative fields, you must:
 
 # API
 
-Your code has access to the following parameters. Your can use the [`await` keyword](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/await).
+Your code has access to the following parameters and can use the [`await` keyword](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/await).
 
 | Name      | Type                                                                                                                           | Description                                                                       |
 | --------- | ------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------- |
