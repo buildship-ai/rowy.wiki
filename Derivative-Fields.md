@@ -130,7 +130,7 @@ You can use the provided `storage` parameter to access Firebase Storage SDK
 
 Problem: Users provide images using external urls however sometimes the images get removed from the host provider, leading to broken links.
 
-Solution: Use the [Node-fetch](https://www.npmjs.com/package/node-fetch) package to download an image from url, then upload it to Firebase storage using the [storage](https://firebase.google.com/docs/reference/admin/node/admin.storage.Storage-1) parameter.
+Solution: Use the [Node-fetch](https://www.npmjs.com/package/node-fetch) package to download an image from an external url, then upload it to Firebase storage using the [storage](https://firebase.google.com/docs/reference/admin/node/admin.storage.Storage-1) parameter.
 
 ```js
 const url = row.ExternalImage;
@@ -155,6 +155,8 @@ const response = await fetch(url);
         metadata: { firebaseStorageDownloadTokens: token }
       }
     });
+    // return data that will stored in firestore as field value
+    // here we're returning an array of images
     return [{
       downloadURL: `https://firebasestorage.googleapis.com/v0/b/${
         bucket.name
