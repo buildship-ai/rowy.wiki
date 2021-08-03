@@ -27,7 +27,7 @@
 - [Field Types](https://github.com/FiretableProject/firetable/wiki/Field-Types)
 - [Firetable CLI Manual](https://github.com/FiretableProject/firetable-cli#readme)
 - [Firestore Data Model](https://firebase.google.com/docs/firestore/data-model)
-- [Firetable Actions](https://github.com/shamsmosowi/FiretableActions)
+- [Firetable Actions](https://github.com/FiretableProject/FiretableActions)
 
 
 ### Implementation Details
