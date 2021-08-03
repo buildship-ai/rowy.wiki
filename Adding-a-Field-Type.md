@@ -6,17 +6,17 @@ To get started extending Firetable, you must be comfortable writing React and Ty
 
 ### Contents
 
-- [Declare a new field type and set up config](#declare-a-new-field-type-and-set-up-config)
-- [Add `TableCell`](#add-tablecell)
-- [Add `TableEditor`](#add-tableeditor)
-- [Add `SideDrawerField`](#add-sidedrawerfield)
-- [Export the field config](#export-the-field-config)
+- [1. Declare a new field type and set up config](#1-declare-a-new-field-type-and-set-up-config)
+- [2. Add `TableCell`](#2-add-tablecell)
+- [3. Add `TableEditor`](#3-add-tableeditor)
+- [4. Add `SideDrawerField`](#4-add-sidedrawerfield)
+- [5. Export the field config](#5-export-the-field-config)
 
 </td></tr></tbody></table>
 
 
 
-# Declare a new field type and set up config
+# 1. Declare a new field type and set up config
 
 1. Add a new entry to the `FieldType` enum in [`www/src/constants/fields.ts`](../blob/master/www/src/constants/fields.ts). The all-caps SNAKE_CASE name will be the internal name used to identify this field type.
 
@@ -28,7 +28,7 @@ To get started extending Firetable, you must be comfortable writing React and Ty
 
 
 
-# Add `TableCell`
+# 2. Add `TableCell`
 
 This component is displayed in each cell for this field type.
 
@@ -54,7 +54,7 @@ This component is displayed in each cell for this field type.
 
 
 
-# Add `TableEditor`
+# 3. Add `TableEditor`
 
 This component is displayed when the user double-clicks the table cell for this field type.
 
@@ -66,7 +66,7 @@ Choose which kind of `TableEditor` is best suited for your field type. Import th
 
 
 
-# Add `SideDrawerField`
+# 4. Add `SideDrawerField`
 
 This component is displayed in the `SideDrawer` for this field type. Visually, it is a form field.
 
@@ -74,7 +74,7 @@ It must implement [`ISideDrawerFieldProps`](../blob/master/www/src/components/fi
 
 
 
-# Export the field config
+# 5. Export the field config
 
 When you’re ready to test your new field type, export the code and field config.
 
