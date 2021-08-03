@@ -9,7 +9,7 @@
 - [Getting Started](https://github.com/AntlerVC/firetable/wiki/Getting-Started)
 - [Role Based Security Rules](https://github.com/AntlerVC/firetable/wiki/Role-Based-Security-Rules)
 - [Updating Firetable](https://github.com/AntlerVC/firetable/wiki/Updating-Firetable)
-- [Firetable Cloud Functions](https://github.com/AntlerVC/firetable/wiki/FT-Functions)
+- [Firetable Cloud Functions](https://github.com/AntlerVC/firetable/wiki/Firetable-Cloud-Functions)
 - [Derivative Fields](https://github.com/AntlerVC/firetable/wiki/Derivative-Fields)
 - [Default Values](https://github.com/AntlerVC/firetable/wiki/Default-Values)
 <!--- - [Sparks](https://github.com/AntlerVC/firetable/wiki/Sparks) --->
