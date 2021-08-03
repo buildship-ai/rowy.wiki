@@ -16,10 +16,10 @@
 
 ### Feature Guides
 
+- [Extensions](https://github.com/FiretableProject/firetable/wiki/Extensions)
 - [Derivative Fields](https://github.com/FiretableProject/firetable/wiki/Derivative-Fields)
 - [Default Values](https://github.com/FiretableProject/firetable/wiki/Default-Values)
 - [Adding a Field Type](https://github.com/FiretableProject/firetable/wiki/Adding-a-Field-Type)
-<!--- - [Sparks](https://github.com/FiretableProject/firetable/wiki/Sparks) --->
 
 
 ### Reference
