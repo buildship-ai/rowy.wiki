@@ -1,4 +1,4 @@
-Firetable Cloud Functions add additional functionality to each table. They are required by [Derivative fields](https://github.com/AntlerVC/firetable/wiki/Derivatives), [default values](https://github.com/AntlerVC/firetable/wiki/Default-Values), and [Sparks](https://github.com/AntlerVC/firetable/wiki/Sparks).
+Firetable Cloud Functions add additional functionality to each table. They are required by [Derivative fields](https://github.com/AntlerVC/firetable/wiki/Derivatives), [default values](https://github.com/AntlerVC/firetable/wiki/Default-Values), and [Extensions](https://github.com/AntlerVC/firetable/wiki/Extensions).
 
 Firetable Cloud Functions are Node.js functions that respond to all document writes in the table, using the Firestore [`onWrite` trigger](https://firebase.google.com/docs/reference/functions/providers_firestore_.documentbuilder.html#onwrite).
 
