@@ -1,7 +1,7 @@
 To set up Firetable, you must be comfortable with working with the command line and have at least a basic understanding of how to use npm to install packages globally.
 
 Before you can use Firetable, you must have a Firebase project set up with Firestore and Firebase Authentication enabled.  
-[Create and set up a Firebase project →](https://github.com/FiretableProject/firetable/wiki/Create-and-set-up-a-Firebase-project)
+[Setting up a Firebase project →](https://github.com/FiretableProject/firetable/wiki/Create-and-set-up-a-Firebase-project)
 
 <table><tbody><tr><td>
 
