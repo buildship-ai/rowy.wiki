@@ -26,6 +26,8 @@ To use Derivative fields, you must:
 
 Your code has access to the following parameters and can use the [`await` keyword](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/await).
 
+You can also use npm packages using [CommonJS `require` imports](https://nodejs.org/en/knowledge/getting-started/what-is-require/).
+
 | Name      | Type                                                                                                                           | Description                                                                       |
 | --------- | ------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------- |
 | `row`     | [`Record<string, any>`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeystype)                        | All data in the current row.                                                      |
@@ -62,8 +64,8 @@ Solution: Create a new field that gets the email. It is run on a secure backend 
 
 ```js
 // Get user doc
-const userDoc = db.collection('users').doc(row.uid);
-return userDoc.get('email');
+const userDoc = db.collection("users").doc(row.uid);
+return userDoc.get("email");
 ```
 
 ## Advanced use cases
@@ -79,7 +81,7 @@ Problem: We want to get a list of all airport codes from natural language text.
 Solution: Use [OpenAI’s GPT-3 API](https://openai.com/blog/openai-api/) to extract the airport codes as an array.
 
 ```js
-const got = require('got');
+const got = require("got");
 const prompt = `Airport code extractor:
 
 Text: \"I want to fly form Los Angeles to Miami.\"
@@ -88,21 +90,21 @@ Airport codes: LAX, MIA
 Text: \"${row.text}\"
 Airport codes:`;
 
-const url = 'https://api.openai.com/v1/engines/davinci/completions';
+const url = "https://api.openai.com/v1/engines/davinci/completions";
 const params = {
-    'prompt': prompt,
-    'max_tokens': 60,
-    'temperature': 0.3,
-    'frequency_penalty': 0,
-    'top_p': 1,
-    'stop': ['\n']
+    prompt,
+    max_tokens: 60,
+    temperature: 0.3,
+    frequency_penalty: 0,
+    top_p: 1,
+    stop: ["\n"]
 };
 const headers = {
-    'Authorization': `Bearer ${'YOUR_SECRET_KEY_HERE'}`,
+    "Authorization": `Bearer ${"YOUR_SECRET_KEY_HERE"}`,
 };
 const response = await got.post(url, { json: params, headers: headers }).json();
 
-return response.choices[0].text.split(',').map(x => x.trim())
+return response.choices[0].text.split(",'").map(x => x.trim());
 ```
 
 ### Google Cloud API
@@ -115,63 +117,66 @@ Problem: We want to translate some text into another language.
 Solution: Use the [Google Cloud Translation API](https://console.cloud.google.com/flows/enableapi?apiid=translate.googleapis.com).
 
 ```js
-const { Translate } = require('@google-cloud/translate').v2;
+const { Translate } = require("@google-cloud/translate").v2;
 
 // Instantiates a client 
 const translate = new Translate();
 
 // Translates text field into Spanish
-const [translation] = await translate.translate(row.text, 'es');
-return translation
+const [translation] = await translate.translate(row.text, "es');
+return translation;
 ```
+
 ### Firebase Storage
 
 You can use the provided `storage` parameter to access Firebase Storage SDK
 
-Problem: Users provide images using external urls however sometimes the images get removed from the host provider, leading to broken links.
+Problem: Users provide images using external URLs, but the images could get removed from the host provider, leading to broken images.
 
-Solution:
-1. Use [Node-fetch](https://www.npmjs.com/package/node-fetch) package to download an image from an external url.
-2. Use [File-Type](https://www.npmjs.com/package/file-type) to get the image type. 
-3. Use [uuid](https://www.npmjs.com/package/uuid) to generate unique token used to secure the download url.
-4. Use [storage](https://firebase.google.com/docs/reference/admin/node/admin.storage.Storage-1) parameter to upload the image to Firebase storage.
+Solution: Store a copy of the image in Firebase Storage.
+1. Use [node-fetch](https://www.npmjs.com/package/node-fetch) to download an image from an external URL.
+2. Use [file-Type](https://www.npmjs.com/package/file-type) to get the image type.
+3. Use [uuid](https://www.npmjs.com/package/uuid) to generate a unique token used to secure the download URL and make it downloadable.
+4. Use the [storage](https://firebase.google.com/docs/reference/admin/node/admin.storage.Storage-1) parameter to upload the image to Firebase Storage.
 
 ```js
-const url = row.externalImage;
 const fetch = require("node-fetch");
+const FileType = require("file-type");
+const uuid = require("uuid");
+
+const url = row.externalImage;
 const response = await fetch(url);
-  if (response.ok) {
-    // once the response is successful get buffer data
-    const dataBuffer = await response.buffer()
-    // get the project's default bucket
-    const bucket = storage.bucket();
-    const fileName = url.split('/').pop()
-    // using file-type package to extract the type from the buffer
-    const FileType = require('file-type');
-    const fileType = await FileType.fromBuffer(dataBuffer);
-    // set the file path, here we're keeping the file path in the same structure relative to firestore document
-    const file = bucket.file(`${ref.path}/${fileName}${fileName.includes(".")?"":`.${fileType.ext}`}`);
-    // using uuid package to generate unique download token
-    const uuid = require("uuid");
-    const token = uuid.v4();
-    // upload the image
-    await file.save(dataBuffer, {
-      metadata: {
-        contentType:fileType.mime,
-        metadata: { firebaseStorageDownloadTokens: token }
-      }
-    });
-    // return data that will stored in Firestore as the field value
-    // here we're returning an array of image objects that will be displayed by the Firetable UI
-    return [{
-      downloadURL: `https://firebasestorage.googleapis.com/v0/b/${
-        bucket.name
-      }/o/${encodeURIComponent(file.name)}?alt=media&token=${token}`,
-      name: fileName,
-      type: fileType.mime,
-      lastModifiedTS: new Date()
-    }]
+
+if (response.ok) {
+  // Once the response is successful, get buffer data
+  const dataBuffer = await response.buffer();
+  // Get the Firebase project’s default bucket
+  const bucket = storage.bucket();
+  const fileName = url.split("/").pop();
+  // Use file-type to extract the type from the buffer
+  const fileType = await FileType.fromBuffer(dataBuffer);
+  // Set the file path in the same structure as the Firestore document
+  const file = bucket.file(`${ref.path}/${fileName}${fileName.includes(".") ? "": `.${fileType.ext}`}`);
+  // Generate a unique download token
+  const token = uuid.v4();
+  // Upload the image
+  await file.save(dataBuffer, {
+    metadata: {
+      contentType: fileType.mime,
+      metadata: { firebaseStorageDownloadTokens: token }
+    }
+  });
+  // Return data that will stored as the field value
+  // Return an array of image objects that will be displayed by the Firetable UI
+  return [{
+    downloadURL: `https://firebasestorage.googleapis.com/v0/b/${
+      bucket.name
+    }/o/${encodeURIComponent(file.name)}?alt=media&token=${token}`,
+    name: fileName,
+    type: fileType.mime,
+    lastModifiedTS: new Date()
+  }];
 }
 
-return []
+return [];
 ```
