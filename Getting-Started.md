@@ -3,6 +3,8 @@ To set up Firetable, you must be comfortable with working with the command line 
 Before you can use Firetable, you must have a Firebase project set up with Firestore and Firebase Authentication enabled.  
 [Setting up a Firebase project →](https://github.com/FiretableProject/firetable/wiki/Setting-Up-a-Firebase-Project)
 
+
+
 <table><tbody><tr><td>
 
 ### Contents
@@ -12,6 +14,7 @@ Before you can use Firetable, you must have a Firebase project set up with Fires
 - [Set up Firetable: Manually](#set-up-firetable-manually) 
 
 </td></tr></tbody></table>
+
 
 
 # Installation requirements
