@@ -7,7 +7,7 @@
 ### Set Up Guides
 
 - [Getting Started](https://github.com/FiretableProject/firetable/wiki/Getting-Started)
-- [Setting Up a Firebase Project](https://github.com/FiretableProject/firetable/Setting-Up-a-Firebase-Project)
+- [Setting Up a Firebase Project](https://github.com/FiretableProject/firetable/wiki/Setting-Up-a-Firebase-Project)
 - [Role Based Security Rules](https://github.com/FiretableProject/firetable/wiki/Role-Based-Security-Rules)
 - [Updating Firetable](https://github.com/FiretableProject/firetable/wiki/Updating-Firetable)
 - [Firetable Cloud Functions](https://github.com/FiretableProject/firetable/wiki/Firetable-Cloud-Functions)
