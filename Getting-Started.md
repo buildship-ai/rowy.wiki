@@ -1,5 +1,8 @@
 To set up Firetable, you must be comfortable with working with the command line and have at least a basic understanding of how to use npm to install packages globally.
 
+Before you can use Firetable, you must have a Firebase project set up with Firestore and Firebase Authentication enabled.  
+[Create and set up a Firebase project →](https://github.com/FiretableProject/firetable/wiki/Create-and-set-up-a-Firebase-project)
+
 <table><tbody><tr><td>
 
 ### Contents
@@ -31,8 +34,6 @@ firebase login
 [Firetable CLI](https://github.com/AntlerVC/firetable-cli#readme) automates the steps required to set up the Firetable app on your computer.
 
 _Alternatively, if you don’t want to install using Firetable CLI, you can [set it up manually](#set-up-firetable-manually) using the instructions in the next section._
-
-Before you can use Firetable, you must have a Firebase project set up with Firestore and Firebase Authentication enabled. In case you do not have a Firebase project, you can set it up using [instructions here](https://github.com/FiretableProject/firetable/wiki/Create-and-set-up-a-Firebase-project).
 
 1. Install the Firetable CLI globally.
     ```
