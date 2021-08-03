@@ -5,8 +5,8 @@ To set up Firetable, you must be comfortable with working with the command line 
 ### Contents
 
 - [Installation requirements](#installation-requirements)
-- [Setup Firetable: Using Firetable CLI (Recommended)](#set-up-firetable-with-the-firetable-cli)
-- [Setup Firetable: Manually](#manually-set-up-firetable-app) 
+- [Set up Firetable: Using Firetable CLI (Recommended)](#set-up-firetable-using-firetable-cli)
+- [Set up Firetable: Manually](#set-up-firetable-manually) 
 
 </td></tr></tbody></table>
 
@@ -14,9 +14,9 @@ To set up Firetable, you must be comfortable with working with the command line 
 # Installation requirements
 
 - [Git](https://git-scm.com/downloads)
-- [Node](https://nodejs.org/en/download/) 10, 11, or 12
-- [Yarn](https://classic.yarnpkg.com/en/docs/install/)
-- [Firebase CLI](https://firebase.google.com/docs/cli) 8
+- [Node](https://nodejs.org/en/download/) 10+
+- [Yarn](https://classic.yarnpkg.com/en/docs/install/) 1
+- [Firebase CLI](https://firebase.google.com/docs/cli) 8+
 
 Also, make sure you are logged in to your Firebase account in the Firebase CLI:
 ```
@@ -24,13 +24,13 @@ firebase login
 ```
 
 
-# Setup Firetable: Using Firetable CLI
+# Set up Firetable: Using Firetable CLI
 
 ✅ **RECOMMENDED** 
 
 [Firetable CLI](https://github.com/AntlerVC/firetable-cli#readme) automates the steps required to set up the Firetable app on your computer.
 
-_Alternatively, if you don’t want to install using Firetable CLI, you can [set it up manually](#manually-set-up-firetable-app) using the instructions in the next section._
+_Alternatively, if you don’t want to install using Firetable CLI, you can [set it up manually](#set-up-firetable-manually) using the instructions in the next section._
 
 Before you can use Firetable, you must have a Firebase project set up with Firestore and Firebase Authentication enabled. In case you do not have a Firebase project, you can set it up using [instructions here](https://github.com/FiretableProject/firetable/wiki/Create-and-set-up-a-Firebase-project).
 
@@ -56,12 +56,12 @@ When you first sign in to Firetable, you may see an error in the bottom-left, �
 
 <img src="https://raw.githubusercontent.com/wiki/AntlerVC/firetable/images/must-set-roles.png" alt="Screenshot of error" width="467" height="90" />
 
-Firetable relies on role-based access controls. You can quickly set your account to have the `ADMIN` role with the Firetable CLI using the [**instructions here.**](https://github.com/AntlerVC/firetable/wiki/Role-Based-Security-Rules#set-user-roles-with-the-firetable-cli)
+Firetable relies on role-based access controls. You can quickly set your account to have the `ADMIN` role with the Firetable CLI using the [instructions here.](https://github.com/AntlerVC/firetable/wiki/Role-Based-Security-Rules#set-user-roles-with-the-firetable-cli)
 
 
-# Setup Firetable: Manually
+# Set up Firetable: Manually
 
-If you don’t want to [setup using Firetable CLI](#setup-firetable-using-firetable-cli) as described above, then follow these steps:
+If you don’t want to [setup using Firetable CLI](#set-up-firetable-using-firetable-cli) as described above, then follow these steps:
 
 1. Clone this repo.
     ```
