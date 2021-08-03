@@ -1,7 +1,7 @@
 To set up Firetable, you must be comfortable with working with the command line and have at least a basic understanding of how to use npm to install packages globally.
 
 Before you can use Firetable, you must have a Firebase project set up with Firestore and Firebase Authentication enabled.  
-[Setting up a Firebase project →](https://github.com/FiretableProject/firetable/wiki/Create-and-set-up-a-Firebase-project)
+[Setting up a Firebase project →](https://github.com/FiretableProject/firetable/wiki/Setting-Up-a-Firebase-project)
 
 <table><tbody><tr><td>
 
@@ -31,7 +31,7 @@ firebase login
 
 ✅ **RECOMMENDED** 
 
-[Firetable CLI](https://github.com/AntlerVC/firetable-cli#readme) automates the steps required to set up the Firetable app on your computer.
+[Firetable CLI](https://github.com/FiretableProject/firetable-cli#readme) automates the steps required to set up the Firetable app on your computer.
 
 _Alternatively, if you don’t want to install using Firetable CLI, you can [set it up manually](#set-up-firetable-manually) using the instructions in the next section._
 
@@ -55,9 +55,9 @@ _Alternatively, if you don’t want to install using Firetable CLI, you can [set
 
 When you first sign in to Firetable, you may see an error in the bottom-left, “You must set roles for this user.”
 
-<img src="https://raw.githubusercontent.com/wiki/AntlerVC/firetable/images/must-set-roles.png" alt="Screenshot of error" width="467" height="90" />
+<img src="https://raw.githubusercontent.com/wiki/FiretableProject/firetable/images/must-set-roles.png" alt="Screenshot of error" width="467" height="90" />
 
-Firetable relies on role-based access controls. You can quickly set your account to have the `ADMIN` role with the Firetable CLI using the [instructions here.](https://github.com/AntlerVC/firetable/wiki/Role-Based-Security-Rules#set-user-roles-with-the-firetable-cli)
+Firetable relies on role-based access controls. You can quickly set your account to have the `ADMIN` role with the Firetable CLI using the [instructions here.](https://github.com/FiretableProject/firetable/wiki/Role-Based-Security-Rules#set-user-roles-with-the-firetable-cli)
 
 
 # Set up Firetable: Manually
@@ -66,7 +66,7 @@ If you don’t want to [setup using Firetable CLI](#set-up-firetable-using-firet
 
 1. Clone this repo.
     ```
-    git clone https://github.com/AntlerVC/firetable.git
+    git clone https://github.com/FiretableProject/firetable.git
     ```
 
 2. Set React app environment variables.
