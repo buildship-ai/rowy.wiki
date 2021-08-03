@@ -133,7 +133,7 @@ Problem: Users provide images using external urls however sometimes the images g
 Solution: Use the [Node-fetch](https://www.npmjs.com/package/node-fetch) package to download an image from an external url, then upload it to Firebase storage using the [storage](https://firebase.google.com/docs/reference/admin/node/admin.storage.Storage-1) parameter.
 
 ```js
-const url = row.ExternalImage;
+const url = row.externalImage;
 const fetch = require("node-fetch");
 const response = await fetch(url);
   if (response.ok) {
@@ -142,11 +142,12 @@ const response = await fetch(url);
     // get the project's default bucket
     const bucket = storage.bucket();
     const fileName = url.split('/').pop()
+    // using file-type package to extract the type from the buffer
     const FileType = require('file-type');
-    console.log("FileType");
     const fileType = await FileType.fromBuffer(dataBuffer);
     // set the file path, here we're keeping the file path in the same structure relative to firestore document
     const file = bucket.file(`${ref.path}/${fileName}${fileName.includes(".")?"":`.${fileType.ext}`}`);
+    // using uuid package to generate unique download token
     const uuid = require("uuid");
     const token = uuid.v4();
     await file.save(dataBuffer, {
@@ -155,8 +156,8 @@ const response = await fetch(url);
         metadata: { firebaseStorageDownloadTokens: token }
       }
     });
-    // return data that will stored in firestore as field value
-    // here we're returning an array of images
+    // return data that will stored in Firestore as the field value
+    // here we're returning an array of image objects that will be displayed by the Firetable UI
     return [{
       downloadURL: `https://firebasestorage.googleapis.com/v0/b/${
         bucket.name
