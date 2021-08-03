@@ -1,41 +1,42 @@
 # Firetable Wiki
 
-- [Home](https://github.com/AntlerVC/firetable/wiki/Home)
+- [Home](https://github.com/FiretableProject/firetable/wiki/Home)
 
 
 
 ### Set Up Guides
 
-- [Getting Started](https://github.com/AntlerVC/firetable/wiki/Getting-Started)
-- [Role Based Security Rules](https://github.com/AntlerVC/firetable/wiki/Role-Based-Security-Rules)
-- [Updating Firetable](https://github.com/AntlerVC/firetable/wiki/Updating-Firetable)
-- [Firetable Cloud Functions](https://github.com/AntlerVC/firetable/wiki/Firetable-Cloud-Functions)
+- [Getting Started](https://github.com/FiretableProject/firetable/wiki/Getting-Started)
+- [Create and Set Up a Firebase Project](https://github.com/FiretableProject/firetable/Create-and-Set-Up-a-Firebase-Project)
+- [Role Based Security Rules](https://github.com/FiretableProject/firetable/wiki/Role-Based-Security-Rules)
+- [Updating Firetable](https://github.com/FiretableProject/firetable/wiki/Updating-Firetable)
+- [Firetable Cloud Functions](https://github.com/FiretableProject/firetable/wiki/Firetable-Cloud-Functions)
 
 
 
 ### Feature Guides
 
-- [Derivative Fields](https://github.com/AntlerVC/firetable/wiki/Derivative-Fields)
-- [Default Values](https://github.com/AntlerVC/firetable/wiki/Default-Values)
-<!--- - [Sparks](https://github.com/AntlerVC/firetable/wiki/Sparks) --->
+- [Derivative Fields](https://github.com/FiretableProject/firetable/wiki/Derivative-Fields)
+- [Default Values](https://github.com/FiretableProject/firetable/wiki/Default-Values)
+<!--- - [Sparks](https://github.com/FiretableProject/firetable/wiki/Sparks) --->
 
 
 ### Reference
 
-- [Field Types](https://github.com/AntlerVC/firetable/wiki/Field-Types)
-- [Firetable CLI Manual](https://github.com/AntlerVC/firetable-cli#readme)
+- [Field Types](https://github.com/FiretableProject/firetable/wiki/Field-Types)
+- [Firetable CLI Manual](https://github.com/FiretableProject/firetable-cli#readme)
 - [Firestore Data Model](https://firebase.google.com/docs/firestore/data-model)
 - [Firetable Actions](https://github.com/shamsmosowi/FiretableActions)
 
 
 ### Implementation Details
 
-- [SideDrawer](https://github.com/AntlerVC/firetable/wiki/Implementation-Details:-SideDrawer)
+- [SideDrawer](https://github.com/FiretableProject/firetable/wiki/Implementation-Details:-SideDrawer)
 
 
 
 ### 
 
-- [Roadmap](https://github.com/AntlerVC/firetable/wiki/Roadmap)
+- [Roadmap](https://github.com/FiretableProject/firetable/wiki/Roadmap)
 
 <div />
