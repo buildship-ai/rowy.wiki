@@ -1,5 +1,3 @@
-# Create and set up a Firebase project
-
 Before you can use Firetable, you must have a Firebase project set up with Firestore and Firebase Authentication enabled.
 
 1. Create a new project using the [Firebase Console.](https://console.firebase.google.com/)
@@ -25,9 +23,9 @@ Before you can use Firetable, you must have a Firebase project set up with Fires
           }
         }
         ```
-    3. Set up your own custom rules with role-based access [using our guide here.](https://github.com/AntlerVC/firetable/wiki/Role-Based-Security-Rules)
+    3. Set up your own custom rules with role-based access [using our guide here.](https://github.com/FiretableProject/firetable/wiki/Role-Based-Security-Rules)
 
-3. Upgrade project to the Blaze Plan. This is required if you upload any Firetable Cloud Functions. You can stay on the Free (Spark) Plan until you upload a Cloud Function.
+3. Upgrade project to the Blaze Plan. This is required if you upload any [Firetable Cloud Functions](https://github.com/FiretableProject/firetable/wiki/Firetable-Cloud-Functions). You can stay on the Free (Spark) Plan until you upload a Cloud Function.
 
 4. Enable the Google sign-in method in [Authentication > Sign-in method.](https://console.firebase.google.com/project/_/authentication/providers)  
     [Firebase instructions ↗](https://firebase.google.com/docs/auth/web/google-signin)
