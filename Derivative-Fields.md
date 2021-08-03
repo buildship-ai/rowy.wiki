@@ -130,7 +130,11 @@ You can use the provided `storage` parameter to access Firebase Storage SDK
 
 Problem: Users provide images using external urls however sometimes the images get removed from the host provider, leading to broken links.
 
-Solution: Use the [Node-fetch](https://www.npmjs.com/package/node-fetch) package to download an image from an external url, then upload it to Firebase storage using the [storage](https://firebase.google.com/docs/reference/admin/node/admin.storage.Storage-1) parameter.
+Solution:
+1. Use [Node-fetch](https://www.npmjs.com/package/node-fetch) package to download an image from an external url.
+2. Use [File-Type](https://www.npmjs.com/package/file-type) to get the image type. 
+3. Use [uuid](https://www.npmjs.com/package/uuid) to generate unique token used to secure the download url.
+4. Use [storage](https://firebase.google.com/docs/reference/admin/node/admin.storage.Storage-1) parameter to upload the image to Firebase storage.
 
 ```js
 const url = row.externalImage;
@@ -150,6 +154,7 @@ const response = await fetch(url);
     // using uuid package to generate unique download token
     const uuid = require("uuid");
     const token = uuid.v4();
+    // upload the image
     await file.save(dataBuffer, {
       metadata: {
         contentType:fileType.mime,
