@@ -18,7 +18,7 @@ To use Derivative fields, you must:
   * [Advanced use cases](#advanced-use-cases)
     + [REST API request](#rest-api-request)
     + [Google Cloud API](#google-cloud-api)
-
+    + [Firebase Storage](#firebase-storage)
 </td></tr></tbody></table>
 
 
@@ -123,4 +123,47 @@ const translate = new Translate();
 // Translates text field into Spanish
 const [translation] = await translate.translate(row.text, 'es');
 return translation
+```
+### Firebase Storage
+
+You can use the provided `storage` parameter to access Firebase Storage SDK
+
+Problem: Users provide images using external urls however sometimes the images get removed from the host provider, leading to broken links.
+
+Solution: Use the [Node-fetch](https://www.npmjs.com/package/node-fetch) package to download an image from url, then upload it to Firebase storage using the [storage](https://firebase.google.com/docs/reference/admin/node/admin.storage.Storage-1) parameter.
+
+```js
+const url = row.ExternalImage;
+const fetch = require("node-fetch");
+const response = await fetch(url);
+  if (response.ok) {
+    // once the response is successful get buffer data
+    const dataBuffer = await response.buffer()
+    // get the project's default bucket
+    const bucket = storage.bucket();
+    const fileName = url.split('/').pop()
+    const FileType = require('file-type');
+    console.log("FileType");
+    const fileType = await FileType.fromBuffer(dataBuffer);
+    // set the file path, here we're keeping the file path in the same structure relative to firestore document
+    const file = bucket.file(`${ref.path}/${fileName}${fileName.includes(".")?"":`.${fileType.ext}`}`);
+    const uuid = require("uuid");
+    const token = uuid.v4();
+    await file.save(dataBuffer, {
+      metadata: {
+        contentType:fileType.mime,
+        metadata: { firebaseStorageDownloadTokens: token }
+      }
+    });
+    return [{
+      downloadURL: `https://firebasestorage.googleapis.com/v0/b/${
+        bucket.name
+      }/o/${encodeURIComponent(file.name)}?alt=media&token=${token}`,
+      name: fileName,
+      type: fileType.mime,
+      lastModifiedTS: new Date()
+    }]
+}
+
+return []
 ```
