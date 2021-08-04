@@ -4,7 +4,7 @@ Before you can use Firetable, you must have a Firebase project set up with Fires
 [Setting up a Firebase project →](https://github.com/FiretableProject/firetable/wiki/Setting-Up-a-Firebase-Project)
 
 
-
+Interested in a cloud version instead of self hosting? [Email us](mailto:hello@firetable.cloud) :)
 <table><tbody><tr><td>
 
 ### Contents
