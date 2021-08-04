@@ -17,26 +17,26 @@ Default values can be set for any column and will be set whenever a new row is c
 
 
 
-# Undefined
+## Undefined
 
 By default, the field’s value is `undefined`. This value is ignored by Firestore, so the field won’t be set at all in the database.
 
 
-# Null
+## Null
 
 Setting the default value as `null` makes it possible to filter rows by empty fields.
 
 
-# Static
+## Static
 
 Setting a static value will make all new rows have the same value for this field by default.
 
 
-# Dynamic
+## Dynamic
 
 Setting a dynamic value lets you use JavaScript code to generate a default field value. You must first [set up Firetable Cloud Functions](https://github.com/FiretableProject/firetable/wiki/Firetable-Cloud-Functions).
 
-## API
+### API
 
 Your code has access to the following parameters and can use the [`await` keyword](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/await).
 
