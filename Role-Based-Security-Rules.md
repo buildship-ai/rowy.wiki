@@ -1,28 +1,17 @@
 Firetable has role-based access controls using Firestore Security Rules and custom claims in Firebase Authentication.  
 [Read more about custom claims ↗](https://firebase.google.com/docs/auth/admin/custom-claims)
 
-To use Firetable, you must:
-- set user roles and
-- write appropriate Firestore Security Rules for your collections.
+### To use Firetable, you must:
+1. Set user roles 
+    - [Using Firetable CLI](#using-firetable-cli-recommended) (or)
+    - [Using Node.js script](#using-nodejs-script)
+2. Write Firestore Security Rules for your collections
+    - [Required Firetable rules](#required-firetable-rules)
+    - [Helper functions](#helper-functions)
 
+# 1. Set user roles
 
-
-<table><tbody><tr><td>
-
-### Contents
-
-- [Set user roles with the Firetable CLI](#set-user-roles-with-the-firetable-cli)
-  * [Example roles](#example-roles)
-- [Set user roles with a Node.js script](#set-user-roles-with-a-nodejs-script)
-- [Write Firestore Security Rules with user roles](#write-firestore-security-rules-with-user-roles)
-  * [Helper functions](#helper-functions)
-  * [Required Firetable rules](#required-firetable-rules)
-
-</td></tr></tbody></table>
-
-
-
-# Set user roles with the Firetable CLI
+## Using Firetable CLI (Recommended)
 
 1. Download your project’s service account private key file from the Firebase Console in [Project Settings > Service Accounts.](https://console.firebase.google.com/u/0/project/_/settings/serviceaccounts/adminsdk) This is used to run Firebase Admin SDK commands on your computer.
 
@@ -37,7 +26,7 @@ To use Firetable, you must:
 
 ⚠️ Before setting any user roles, ensure that the email has a corresponding account on [Firebase Auth](https://console.firebase.google.com/project/_/authentication/users). 
 
-## Example roles
+### Example roles
 
 - Give your account the `ADMIN` role for testing purposes.
     ```
@@ -49,9 +38,7 @@ To use Firetable, you must:
     firetable auth:setRoles someone_else@gmail.com VIEWER,OPS
     ```
 
-
-
-# Set user roles with a Node.js script
+## Using Node.js script
 
 Alternatively, you can run this Node.js script to set roles on a Firebase Authentication user. You can run it in your command line or as part of a Cloud Function.
 
@@ -89,37 +76,11 @@ setClaims("EMAIL", {
 
 
 
-# Write Firestore Security Rules with user roles
+# 2. Write Firestore Security Rules with user roles
 
 Before continuing, make sure to read [Firebase’s guide on writing Firestore Security Rules ↗](https://firebase.google.com/docs/firestore/security/rules-structure)
 
 To apply your rules, paste them in the [Firebase Console here](https://console.firebase.google.com/u/0/project/_/firestore/rules) and make sure to **Publish** them.
-
-
-
-## Helper functions
-
-Here are some helper functions you can use to make it easier to write rules.  
-[Read more about custom rules functions ↗](https://firebase.google.com/docs/firestore/security/rules-conditions#custom_functions)
-
-```js
-    // User must have one role. `role` is a string.
-    function hasRole(role) {
-      return role in request.auth.token.roles
-    }
-
-    // User must have at least one of the following roles. `roles` is an array of strings.
-    function hasAnyRole(roles) {
-      return request.auth.token.roles.hasAny(roles)
-    }
-
-    // User UID must be the same as document ID.
-    function isOwner(docId) {
-      return request.auth.uid == resource.id || request.auth.uid == docId
-    }
-```
-
-
 
 ## Required Firetable rules
 
@@ -171,3 +132,26 @@ service cloud.firestore {
   }
 }
 ```
+
+## Helper functions
+
+Here are some helper functions you can use to make it easier to write rules.  
+[Read more about custom rules functions ↗](https://firebase.google.com/docs/firestore/security/rules-conditions#custom_functions)
+
+```js
+    // User must have one role. `role` is a string.
+    function hasRole(role) {
+      return role in request.auth.token.roles
+    }
+
+    // User must have at least one of the following roles. `roles` is an array of strings.
+    function hasAnyRole(roles) {
+      return request.auth.token.roles.hasAny(roles)
+    }
+
+    // User UID must be the same as document ID.
+    function isOwner(docId) {
+      return request.auth.uid == resource.id || request.auth.uid == docId
+    }
+```
+
