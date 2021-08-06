@@ -78,15 +78,14 @@ setClaims("EMAIL", {
 
 # 2. Write Firestore Security Rules with user roles
 
-Before continuing, make sure to read [Firebase’s guide on writing Firestore Security Rules ↗](https://firebase.google.com/docs/firestore/security/rules-structure)
+⚠️ IMPORTANT: Before continuing, in case you are not familiar with Firestore Security Rules, make sure to read about it [here](https://firebase.google.com/docs/firestore/security/rules-structure).
 
-To apply your rules, paste them in the [Firebase Console here](https://console.firebase.google.com/u/0/project/_/firestore/rules) and make sure to **Publish** them.
 
 ## Required Firetable rules
 
-**⚠️ IMPORTANT:** If you write your own custom rules, make sure you include these rules, which are required for users to read and write to Firetable-specific collections. These include the helper functions above.
+**⚠️ IMPORTANT:** If you write your own custom rules, add required rules by using the example below to add role-based access to your collections. These will add required user roles with the ability to READ and WRITE to Firetable-specific collections. (Rules editor can be found under Firestore Database → Rules in [Firebase console](https://console.firebase.google.com/u/0/project/_/firestore/rules) of your project)
 
-Use the required rules below as an example of how to write rules for your collections with role-based access controls.
+Make sure to give "ADMIN" user and any other user role you want (eg: INTERNAL) - access to Firetable specific collections such as (_FIRETABLE_, _FT_USERS) and any other collection you want them to be able to access using Firetable). 
 
 ```js
 rules_version = '2'
