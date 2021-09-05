@@ -2,7 +2,7 @@
 
 Extensions are cloud functions that simplify integrations with Firestore.
 
-**Extensions require [FT-Build](https://github.com/AntlerVC/firetable/wiki/FT-Functions#setting-up-cloud-run-ft-builder) to be setup**
+**Extensions require [FT-Build](https://github.com/FiretableProject/FunctionsBuilder) to be setup**
 
 Extensions that integrate 3rd party services use [Google Secret Manager](https://cloud.google.com/secret-manager) to store and access the secrets of the services. Ensure that the Secret Manager is enabled and the required secret added before using the extension in Firetable.
 
